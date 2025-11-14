@@ -36,7 +36,7 @@ export class ToastService {
     toastContainer.appendChild(toast);
 
     setTimeout(() => {
-      if (!toastContainer.contains(toast)) {
+      if (toastContainer.contains(toast)) {
         toastContainer.removeChild(toast);
       }
     }, duration);
